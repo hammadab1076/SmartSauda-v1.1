@@ -1,0 +1,5 @@
+Analyzing Smart_sauda1...                                       
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\cart_screen.dart:182:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\customer\presentation\screens\customer_dashboard.dart:73:35 - deprecated_member_use
+

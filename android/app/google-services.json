@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "551222766142",
+    "project_id": "project1-98e9a",
+    "storage_bucket": "project1-98e9a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551222766142:android:4ea05f3732544c2d877f6f",
+        "android_client_info": {
+          "package_name": "com.example.practice_firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "551222766142-q1e3cgvbo0gtmj0ivn5cqg8u2246lj7v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJh8HKcON_GQDNQLvFBdK4i-ZdwODHJgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "551222766142-q1e3cgvbo0gtmj0ivn5cqg8u2246lj7v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "551222766142-kpjqjn71rkio7v6jcf7a8fpu130icivo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.practiceFirebase"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:551222766142:android:9335bc6b2d5d040d877f6f",
+        "android_client_info": {
+          "package_name": "com.example.smart_sauda1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "551222766142-q1e3cgvbo0gtmj0ivn5cqg8u2246lj7v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJh8HKcON_GQDNQLvFBdK4i-ZdwODHJgc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "551222766142-q1e3cgvbo0gtmj0ivn5cqg8u2246lj7v.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "551222766142-kpjqjn71rkio7v6jcf7a8fpu130icivo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.practiceFirebase"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

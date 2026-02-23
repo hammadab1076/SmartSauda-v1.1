@@ -1,0 +1,6 @@
+Analyzing Smart_sauda1...                                       
+
+   info - The private field _language could be 'final' - lib\core\widgets\dialogs\preferences_dialog.dart:15:10 - prefer_final_fields
+warning - Unused import: 'package:cloud_firestore/cloud_firestore.dart' - lib\features\customer\presentation\screens\cart_screen.dart:3:8 - unused_import
+   info - The parameter name 'sum' matches a visible type name - lib\features\customer\presentation\screens\cart_screen.dart:76:53 - avoid_types_as_parameter_names
+
